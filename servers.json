@@ -1,5 +1,45 @@
 [
     {
+        "id": "vpn233558271.opengw.net:995",
+        "name": "South Korea 3859",
+        "country": "South Korea",
+        "host": "vpn233558271.opengw.net",
+        "port": 995,
+        "username": "vpn",
+        "password": "vpn",
+        "is_new": true
+    },
+    {
+        "id": "vpn741617153.opengw.net:1471",
+        "name": "Unknown 602",
+        "country": "Unknown",
+        "host": "vpn741617153.opengw.net",
+        "port": 1471,
+        "username": "vpn",
+        "password": "vpn",
+        "is_new": true
+    },
+    {
+        "id": "vpn315810832.opengw.net:1343",
+        "name": "Unknown 603",
+        "country": "Unknown",
+        "host": "vpn315810832.opengw.net",
+        "port": 1343,
+        "username": "vpn",
+        "password": "vpn",
+        "is_new": true
+    },
+    {
+        "id": "vpn585930255.opengw.net:1387",
+        "name": "Unknown 604",
+        "country": "Unknown",
+        "host": "vpn585930255.opengw.net",
+        "port": 1387,
+        "username": "vpn",
+        "password": "vpn",
+        "is_new": true
+    },
+    {
         "id": "vpn827763319.opengw.net:1761",
         "name": "Unknown 598",
         "country": "Unknown",
@@ -7,7 +47,7 @@
         "port": 1761,
         "username": "vpn",
         "password": "vpn",
-        "is_new": true
+        "is_new": false
     },
     {
         "id": "vpn589382420.opengw.net:1927",
@@ -17,7 +57,7 @@
         "port": 1927,
         "username": "vpn",
         "password": "vpn",
-        "is_new": true
+        "is_new": false
     },
     {
         "id": "vpn346287485.opengw.net:1935",
@@ -27,7 +67,7 @@
         "port": 1935,
         "username": "vpn",
         "password": "vpn",
-        "is_new": true
+        "is_new": false
     },
     {
         "id": "vpn417609094.opengw.net:1487",
@@ -37,7 +77,7 @@
         "port": 1487,
         "username": "vpn",
         "password": "vpn",
-        "is_new": true
+        "is_new": false
     },
     {
         "id": "vpn783575401.opengw.net:995",

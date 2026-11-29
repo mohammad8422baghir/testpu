@@ -1,0 +1,42 @@
+[
+    {
+        "id": "vpn827763319.opengw.net:1761",
+        "name": "Unknown 598",
+        "country": "Unknown",
+        "host": "vpn827763319.opengw.net",
+        "port": 1761,
+        "username": "vpn",
+        "password": "vpn",
+        "is_new": true
+    },
+    {
+        "id": "vpn589382420.opengw.net:1927",
+        "name": "Unknown 599",
+        "country": "Unknown",
+        "host": "vpn589382420.opengw.net",
+        "port": 1927,
+        "username": "vpn",
+        "password": "vpn",
+        "is_new": true
+    },
+    {
+        "id": "vpn346287485.opengw.net:1935",
+        "name": "Unknown 600",
+        "country": "Unknown",
+        "host": "vpn346287485.opengw.net",
+        "port": 1935,
+        "username": "vpn",
+        "password": "vpn",
+        "is_new": true
+    },
+    {
+        "id": "vpn417609094.opengw.net:1487",
+        "name": "Unknown 601",
+        "country": "Unknown",
+        "host": "vpn417609094.opengw.net",
+        "port": 1487,
+        "username": "vpn",
+        "password": "vpn",
+        "is_new": true
+    }
+]

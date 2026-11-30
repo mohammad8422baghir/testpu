@@ -1,40 +1,30 @@
 [
     {
-        "id": "vpn718624938.opengw.net:995",
-        "name": "Unknown 612",
+        "id": "vpn151201173.opengw.net:1822",
+        "name": "Unknown 616",
         "country": "Unknown",
-        "host": "vpn718624938.opengw.net",
-        "port": 995,
+        "host": "vpn151201173.opengw.net",
+        "port": 1822,
         "username": "vpn",
         "password": "vpn",
         "is_new": true
     },
     {
-        "id": "vpn409276817.opengw.net:1416",
-        "name": "Unknown 613",
+        "id": "vpn876861581.opengw.net:1384",
+        "name": "Unknown 617",
         "country": "Unknown",
-        "host": "vpn409276817.opengw.net",
-        "port": 1416,
+        "host": "vpn876861581.opengw.net",
+        "port": 1384,
         "username": "vpn",
         "password": "vpn",
         "is_new": true
     },
     {
-        "id": "vpn820912869.opengw.net:1408",
-        "name": "Unknown 614",
-        "country": "Unknown",
-        "host": "vpn820912869.opengw.net",
-        "port": 1408,
-        "username": "vpn",
-        "password": "vpn",
-        "is_new": true
-    },
-    {
-        "id": "vpn863521180.opengw.net:1386",
-        "name": "Unknown 615",
-        "country": "Unknown",
-        "host": "vpn863521180.opengw.net",
-        "port": 1386,
+        "id": "vpn510493195.opengw.net:1914",
+        "name": "South Korea 3860",
+        "country": "South Korea",
+        "host": "vpn510493195.opengw.net",
+        "port": 1914,
         "username": "vpn",
         "password": "vpn",
         "is_new": true

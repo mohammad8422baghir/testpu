@@ -1,0 +1,92 @@
+[
+    {
+        "id": "vpn934052985.opengw.net:1413",
+        "name": "Unknown 618",
+        "country": "Unknown",
+        "host": "vpn934052985.opengw.net",
+        "port": 1413,
+        "username": "vpn",
+        "password": "vpn",
+        "is_new": true
+    },
+    {
+        "id": "vpn257845930.opengw.net:1256",
+        "name": "Unknown 619",
+        "country": "Unknown",
+        "host": "vpn257845930.opengw.net",
+        "port": 1256,
+        "username": "vpn",
+        "password": "vpn",
+        "is_new": true
+    },
+    {
+        "id": "vpn298469836.opengw.net:1692",
+        "name": "Unknown 620",
+        "country": "Unknown",
+        "host": "vpn298469836.opengw.net",
+        "port": 1692,
+        "username": "vpn",
+        "password": "vpn",
+        "is_new": true
+    },
+    {
+        "id": "vpn293722787.opengw.net:1918",
+        "name": "Unknown 621",
+        "country": "Unknown",
+        "host": "vpn293722787.opengw.net",
+        "port": 1918,
+        "username": "vpn",
+        "password": "vpn",
+        "is_new": true
+    },
+    {
+        "id": "vpn780269316.opengw.net:1660",
+        "name": "Unknown 622",
+        "country": "Unknown",
+        "host": "vpn780269316.opengw.net",
+        "port": 1660,
+        "username": "vpn",
+        "password": "vpn",
+        "is_new": true
+    },
+    {
+        "id": "vpn781601810.opengw.net:1957",
+        "name": "Unknown 623",
+        "country": "Unknown",
+        "host": "vpn781601810.opengw.net",
+        "port": 1957,
+        "username": "vpn",
+        "password": "vpn",
+        "is_new": true
+    },
+    {
+        "id": "vpn374286678.opengw.net:1510",
+        "name": "Unknown 624",
+        "country": "Unknown",
+        "host": "vpn374286678.opengw.net",
+        "port": 1510,
+        "username": "vpn",
+        "password": "vpn",
+        "is_new": true
+    },
+    {
+        "id": "vpn976762825.opengw.net:1244",
+        "name": "Unknown 625",
+        "country": "Unknown",
+        "host": "vpn976762825.opengw.net",
+        "port": 1244,
+        "username": "vpn",
+        "password": "vpn",
+        "is_new": true
+    },
+    {
+        "id": "vpn872750661.opengw.net:1604",
+        "name": "Unknown 626",
+        "country": "Unknown",
+        "host": "vpn872750661.opengw.net",
+        "port": 1604,
+        "username": "vpn",
+        "password": "vpn",
+        "is_new": true
+    }
+]

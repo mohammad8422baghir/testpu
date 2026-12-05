@@ -1,0 +1,42 @@
+[
+    {
+        "id": "vpn820941839.opengw.net:1491",
+        "name": "South Korea 3873",
+        "country": "South Korea",
+        "host": "vpn820941839.opengw.net",
+        "port": 1491,
+        "username": "vpn",
+        "password": "vpn",
+        "is_new": true
+    },
+    {
+        "id": "vpn836897314.opengw.net:1989",
+        "name": "United Arab Emirates 13",
+        "country": "United Arab Emirates",
+        "host": "vpn836897314.opengw.net",
+        "port": 1989,
+        "username": "vpn",
+        "password": "vpn",
+        "is_new": true
+    },
+    {
+        "id": "vpn490445763.opengw.net:995",
+        "name": "South Korea 3874",
+        "country": "South Korea",
+        "host": "vpn490445763.opengw.net",
+        "port": 995,
+        "username": "vpn",
+        "password": "vpn",
+        "is_new": true
+    },
+    {
+        "id": "vpn821724637.opengw.net:1862",
+        "name": "South Korea 3875",
+        "country": "South Korea",
+        "host": "vpn821724637.opengw.net",
+        "port": 1862,
+        "username": "vpn",
+        "password": "vpn",
+        "is_new": true
+    }
+]

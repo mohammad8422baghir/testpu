@@ -1,0 +1,22 @@
+[
+    {
+        "id": "vpn744556868.opengw.net:1494",
+        "name": "Japan 3356",
+        "country": "Japan",
+        "host": "vpn744556868.opengw.net",
+        "port": 1494,
+        "username": "vpn",
+        "password": "vpn",
+        "is_new": true
+    },
+    {
+        "id": "vpn658242458.opengw.net:1344",
+        "name": "Croatia 2",
+        "country": "Croatia",
+        "host": "vpn658242458.opengw.net",
+        "port": 1344,
+        "username": "vpn",
+        "password": "vpn",
+        "is_new": true
+    }
+]

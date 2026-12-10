@@ -1,0 +1,42 @@
+[
+    {
+        "id": "vpn807018541.opengw.net:1541",
+        "name": "United States 540",
+        "country": "United States",
+        "host": "vpn807018541.opengw.net",
+        "port": 1541,
+        "username": "vpn",
+        "password": "vpn",
+        "is_new": true
+    },
+    {
+        "id": "vpn284288740.opengw.net:1340",
+        "name": "Japan 3361",
+        "country": "Japan",
+        "host": "vpn284288740.opengw.net",
+        "port": 1340,
+        "username": "vpn",
+        "password": "vpn",
+        "is_new": true
+    },
+    {
+        "id": "vpn329648374.opengw.net:995",
+        "name": "United States 541",
+        "country": "United States",
+        "host": "vpn329648374.opengw.net",
+        "port": 995,
+        "username": "vpn",
+        "password": "vpn",
+        "is_new": true
+    },
+    {
+        "id": "vpn845278036.opengw.net:1331",
+        "name": "United States 542",
+        "country": "United States",
+        "host": "vpn845278036.opengw.net",
+        "port": 1331,
+        "username": "vpn",
+        "password": "vpn",
+        "is_new": true
+    }
+]

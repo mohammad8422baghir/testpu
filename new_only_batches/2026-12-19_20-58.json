@@ -1,0 +1,42 @@
+[
+    {
+        "id": "vpn131131496.opengw.net:1911",
+        "name": "Japan 3389",
+        "country": "Japan",
+        "host": "vpn131131496.opengw.net",
+        "port": 1911,
+        "username": "vpn",
+        "password": "vpn",
+        "is_new": true
+    },
+    {
+        "id": "vpn824237767.opengw.net:1419",
+        "name": "Russia 1115",
+        "country": "Russia",
+        "host": "vpn824237767.opengw.net",
+        "port": 1419,
+        "username": "vpn",
+        "password": "vpn",
+        "is_new": true
+    },
+    {
+        "id": "vpn979400106.opengw.net:1365",
+        "name": "Russia 1116",
+        "country": "Russia",
+        "host": "vpn979400106.opengw.net",
+        "port": 1365,
+        "username": "vpn",
+        "password": "vpn",
+        "is_new": true
+    },
+    {
+        "id": "vpn618527739.opengw.net:995",
+        "name": "South Korea 3977",
+        "country": "South Korea",
+        "host": "vpn618527739.opengw.net",
+        "port": 995,
+        "username": "vpn",
+        "password": "vpn",
+        "is_new": true
+    }
+]

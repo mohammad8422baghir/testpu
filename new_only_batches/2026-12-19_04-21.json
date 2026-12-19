@@ -1,0 +1,22 @@
+[
+    {
+        "id": "vpn399630262.opengw.net:995",
+        "name": "Brazil 14",
+        "country": "Brazil",
+        "host": "vpn399630262.opengw.net",
+        "port": 995,
+        "username": "vpn",
+        "password": "vpn",
+        "is_new": true
+    },
+    {
+        "id": "vpn878740014.opengw.net:1878",
+        "name": "Russia 1111",
+        "country": "Russia",
+        "host": "vpn878740014.opengw.net",
+        "port": 1878,
+        "username": "vpn",
+        "password": "vpn",
+        "is_new": true
+    }
+]

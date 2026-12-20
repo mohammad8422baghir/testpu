@@ -1,0 +1,62 @@
+[
+    {
+        "id": "vpn205202255.opengw.net:1289",
+        "name": "United States 549",
+        "country": "United States",
+        "host": "vpn205202255.opengw.net",
+        "port": 1289,
+        "username": "vpn",
+        "password": "vpn",
+        "is_new": true
+    },
+    {
+        "id": "vpn308777803.opengw.net:1247",
+        "name": "Japan 3395",
+        "country": "Japan",
+        "host": "vpn308777803.opengw.net",
+        "port": 1247,
+        "username": "vpn",
+        "password": "vpn",
+        "is_new": true
+    },
+    {
+        "id": "vpn877389800.opengw.net:1364",
+        "name": "South Korea 3992",
+        "country": "South Korea",
+        "host": "vpn877389800.opengw.net",
+        "port": 1364,
+        "username": "vpn",
+        "password": "vpn",
+        "is_new": true
+    },
+    {
+        "id": "vpn694919700.opengw.net:1652",
+        "name": "Russia 1121",
+        "country": "Russia",
+        "host": "vpn694919700.opengw.net",
+        "port": 1652,
+        "username": "vpn",
+        "password": "vpn",
+        "is_new": true
+    },
+    {
+        "id": "vpn617023288.opengw.net:1642",
+        "name": "Belarus 15",
+        "country": "Belarus",
+        "host": "vpn617023288.opengw.net",
+        "port": 1642,
+        "username": "vpn",
+        "password": "vpn",
+        "is_new": true
+    },
+    {
+        "id": "vpn463378583.opengw.net:1884",
+        "name": "France 54",
+        "country": "France",
+        "host": "vpn463378583.opengw.net",
+        "port": 1884,
+        "username": "vpn",
+        "password": "vpn",
+        "is_new": true
+    }
+]

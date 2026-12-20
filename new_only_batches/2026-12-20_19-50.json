@@ -1,0 +1,32 @@
+[
+    {
+        "id": "vpn976427607.opengw.net:1357",
+        "name": "South Korea 3991",
+        "country": "South Korea",
+        "host": "vpn976427607.opengw.net",
+        "port": 1357,
+        "username": "vpn",
+        "password": "vpn",
+        "is_new": true
+    },
+    {
+        "id": "vpn599690811.opengw.net:1275",
+        "name": "Russia 1120",
+        "country": "Russia",
+        "host": "vpn599690811.opengw.net",
+        "port": 1275,
+        "username": "vpn",
+        "password": "vpn",
+        "is_new": true
+    },
+    {
+        "id": "vpn141755438.opengw.net:1725",
+        "name": "Greece 5",
+        "country": "Greece",
+        "host": "vpn141755438.opengw.net",
+        "port": 1725,
+        "username": "vpn",
+        "password": "vpn",
+        "is_new": true
+    }
+]

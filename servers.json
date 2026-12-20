@@ -1,5 +1,45 @@
 [
     {
+        "id": "vpn730239535.opengw.net:995",
+        "name": "South Korea 3987",
+        "country": "South Korea",
+        "host": "vpn730239535.opengw.net",
+        "port": 995,
+        "username": "vpn",
+        "password": "vpn",
+        "is_new": true
+    },
+    {
+        "id": "vpn893442734.opengw.net:1890",
+        "name": "South Korea 3988",
+        "country": "South Korea",
+        "host": "vpn893442734.opengw.net",
+        "port": 1890,
+        "username": "vpn",
+        "password": "vpn",
+        "is_new": true
+    },
+    {
+        "id": "vpn496531875.opengw.net:1496",
+        "name": "South Korea 3989",
+        "country": "South Korea",
+        "host": "vpn496531875.opengw.net",
+        "port": 1496,
+        "username": "vpn",
+        "password": "vpn",
+        "is_new": true
+    },
+    {
+        "id": "vpn316072575.opengw.net:995",
+        "name": "South Korea 3990",
+        "country": "South Korea",
+        "host": "vpn316072575.opengw.net",
+        "port": 995,
+        "username": "vpn",
+        "password": "vpn",
+        "is_new": true
+    },
+    {
         "id": "vpn106236784.opengw.net:1475",
         "name": "Japan 3393",
         "country": "Japan",
@@ -7,7 +47,7 @@
         "port": 1475,
         "username": "vpn",
         "password": "vpn",
-        "is_new": true
+        "is_new": false
     },
     {
         "id": "vpn251715705.opengw.net:1781",
@@ -17,7 +57,7 @@
         "port": 1781,
         "username": "vpn",
         "password": "vpn",
-        "is_new": true
+        "is_new": false
     },
     {
         "id": "vpn298110700.opengw.net:1210",
@@ -27,7 +67,7 @@
         "port": 1210,
         "username": "vpn",
         "password": "vpn",
-        "is_new": true
+        "is_new": false
     },
     {
         "id": "vpn842545636.opengw.net:995",
@@ -37,7 +77,7 @@
         "port": 995,
         "username": "vpn",
         "password": "vpn",
-        "is_new": true
+        "is_new": false
     },
     {
         "id": "vpn571765258.opengw.net:1194",
@@ -47,7 +87,7 @@
         "port": 1194,
         "username": "vpn",
         "password": "vpn",
-        "is_new": true
+        "is_new": false
     },
     {
         "id": "vpn840968571.opengw.net:1633",
@@ -57,7 +97,7 @@
         "port": 1633,
         "username": "vpn",
         "password": "vpn",
-        "is_new": true
+        "is_new": false
     },
     {
         "id": "vpn370930721.opengw.net:1238",
@@ -67,7 +107,7 @@
         "port": 1238,
         "username": "vpn",
         "password": "vpn",
-        "is_new": true
+        "is_new": false
     },
     {
         "id": "vpn261485595.opengw.net:995",
@@ -77,7 +117,7 @@
         "port": 995,
         "username": "vpn",
         "password": "vpn",
-        "is_new": true
+        "is_new": false
     },
     {
         "id": "vpn420233133.opengw.net:1212",
@@ -87,7 +127,7 @@
         "port": 1212,
         "username": "vpn",
         "password": "vpn",
-        "is_new": true
+        "is_new": false
     },
     {
         "id": "vpn433564418.opengw.net:1228",

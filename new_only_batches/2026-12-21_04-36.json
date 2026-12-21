@@ -1,0 +1,22 @@
+[
+    {
+        "id": "vpn551398027.opengw.net:1531",
+        "name": "Russia 1122",
+        "country": "Russia",
+        "host": "vpn551398027.opengw.net",
+        "port": 1531,
+        "username": "vpn",
+        "password": "vpn",
+        "is_new": true
+    },
+    {
+        "id": "vpn746818140.opengw.net:1784",
+        "name": "Vietnam 234",
+        "country": "Vietnam",
+        "host": "vpn746818140.opengw.net",
+        "port": 1784,
+        "username": "vpn",
+        "password": "vpn",
+        "is_new": true
+    }
+]

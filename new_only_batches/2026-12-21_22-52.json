@@ -1,0 +1,92 @@
+[
+    {
+        "id": "vpn990821169.opengw.net:995",
+        "name": "South Korea 3995",
+        "country": "South Korea",
+        "host": "vpn990821169.opengw.net",
+        "port": 995,
+        "username": "vpn",
+        "password": "vpn",
+        "is_new": true
+    },
+    {
+        "id": "vpn956356807.opengw.net:995",
+        "name": "South Korea 3996",
+        "country": "South Korea",
+        "host": "vpn956356807.opengw.net",
+        "port": 995,
+        "username": "vpn",
+        "password": "vpn",
+        "is_new": true
+    },
+    {
+        "id": "vpn458403276.opengw.net:1732",
+        "name": "Russia 1123",
+        "country": "Russia",
+        "host": "vpn458403276.opengw.net",
+        "port": 1732,
+        "username": "vpn",
+        "password": "vpn",
+        "is_new": true
+    },
+    {
+        "id": "vpn435063763.opengw.net:995",
+        "name": "South Korea 3997",
+        "country": "South Korea",
+        "host": "vpn435063763.opengw.net",
+        "port": 995,
+        "username": "vpn",
+        "password": "vpn",
+        "is_new": true
+    },
+    {
+        "id": "vpn541430084.opengw.net:1575",
+        "name": "Russia 1124",
+        "country": "Russia",
+        "host": "vpn541430084.opengw.net",
+        "port": 1575,
+        "username": "vpn",
+        "password": "vpn",
+        "is_new": true
+    },
+    {
+        "id": "vpn927134651.opengw.net:995",
+        "name": "South Korea 3998",
+        "country": "South Korea",
+        "host": "vpn927134651.opengw.net",
+        "port": 995,
+        "username": "vpn",
+        "password": "vpn",
+        "is_new": true
+    },
+    {
+        "id": "vpn382792180.opengw.net:1798",
+        "name": "Russia 1125",
+        "country": "Russia",
+        "host": "vpn382792180.opengw.net",
+        "port": 1798,
+        "username": "vpn",
+        "password": "vpn",
+        "is_new": true
+    },
+    {
+        "id": "vpn342369578.opengw.net:1432",
+        "name": "Russia 1126",
+        "country": "Russia",
+        "host": "vpn342369578.opengw.net",
+        "port": 1432,
+        "username": "vpn",
+        "password": "vpn",
+        "is_new": true
+    },
+    {
+        "id": "vpn396939205.opengw.net:1797",
+        "name": "Canada 79",
+        "country": "Canada",
+        "host": "vpn396939205.opengw.net",
+        "port": 1797,
+        "username": "vpn",
+        "password": "vpn",
+        "is_new": true
+    }
+]

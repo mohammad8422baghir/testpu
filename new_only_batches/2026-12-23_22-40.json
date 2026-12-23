@@ -1,0 +1,22 @@
+[
+    {
+        "id": "vpn487722457.opengw.net:1778",
+        "name": "Unknown 628",
+        "country": "Unknown",
+        "host": "vpn487722457.opengw.net",
+        "port": 1778,
+        "username": "vpn",
+        "password": "vpn",
+        "is_new": true
+    },
+    {
+        "id": "vpn809802694.opengw.net:1821",
+        "name": "Unknown 629",
+        "country": "Unknown",
+        "host": "vpn809802694.opengw.net",
+        "port": 1821,
+        "username": "vpn",
+        "password": "vpn",
+        "is_new": true
+    }
+]

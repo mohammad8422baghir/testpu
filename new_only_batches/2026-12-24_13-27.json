@@ -1,0 +1,92 @@
+[
+    {
+        "id": "vpn165170511.opengw.net:995",
+        "name": "South Korea 4010",
+        "country": "South Korea",
+        "host": "vpn165170511.opengw.net",
+        "port": 995,
+        "username": "vpn",
+        "password": "vpn",
+        "is_new": true
+    },
+    {
+        "id": "vpn122360356.opengw.net:1219",
+        "name": "Unknown 630",
+        "country": "Unknown",
+        "host": "vpn122360356.opengw.net",
+        "port": 1219,
+        "username": "vpn",
+        "password": "vpn",
+        "is_new": true
+    },
+    {
+        "id": "vpn911852477.opengw.net:995",
+        "name": "South Korea 4011",
+        "country": "South Korea",
+        "host": "vpn911852477.opengw.net",
+        "port": 995,
+        "username": "vpn",
+        "password": "vpn",
+        "is_new": true
+    },
+    {
+        "id": "vpn652219601.opengw.net:1744",
+        "name": "Japan 3415",
+        "country": "Japan",
+        "host": "vpn652219601.opengw.net",
+        "port": 1744,
+        "username": "vpn",
+        "password": "vpn",
+        "is_new": true
+    },
+    {
+        "id": "vpn637354270.opengw.net:1331",
+        "name": "South Korea 4012",
+        "country": "South Korea",
+        "host": "vpn637354270.opengw.net",
+        "port": 1331,
+        "username": "vpn",
+        "password": "vpn",
+        "is_new": true
+    },
+    {
+        "id": "vpn265193740.opengw.net:1195",
+        "name": "Vietnam 236",
+        "country": "Vietnam",
+        "host": "vpn265193740.opengw.net",
+        "port": 1195,
+        "username": "vpn",
+        "password": "vpn",
+        "is_new": true
+    },
+    {
+        "id": "vpn867929718.opengw.net:1390",
+        "name": "South Korea 4013",
+        "country": "South Korea",
+        "host": "vpn867929718.opengw.net",
+        "port": 1390,
+        "username": "vpn",
+        "password": "vpn",
+        "is_new": true
+    },
+    {
+        "id": "vpn415264927.opengw.net:995",
+        "name": "South Korea 4014",
+        "country": "South Korea",
+        "host": "vpn415264927.opengw.net",
+        "port": 995,
+        "username": "vpn",
+        "password": "vpn",
+        "is_new": true
+    },
+    {
+        "id": "vpn584982117.opengw.net:1631",
+        "name": "Russia 1136",
+        "country": "Russia",
+        "host": "vpn584982117.opengw.net",
+        "port": 1631,
+        "username": "vpn",
+        "password": "vpn",
+        "is_new": true
+    }
+]

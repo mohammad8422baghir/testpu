@@ -1,0 +1,52 @@
+[
+    {
+        "id": "vpn161030207.opengw.net:995",
+        "name": "South Korea 4063",
+        "country": "South Korea",
+        "host": "vpn161030207.opengw.net",
+        "port": 995,
+        "username": "vpn",
+        "password": "vpn",
+        "is_new": true
+    },
+    {
+        "id": "vpn386038481.opengw.net:1690",
+        "name": "Thailand 204",
+        "country": "Thailand",
+        "host": "vpn386038481.opengw.net",
+        "port": 1690,
+        "username": "vpn",
+        "password": "vpn",
+        "is_new": true
+    },
+    {
+        "id": "vpn902538745.opengw.net:1237",
+        "name": "Japan 3438",
+        "country": "Japan",
+        "host": "vpn902538745.opengw.net",
+        "port": 1237,
+        "username": "vpn",
+        "password": "vpn",
+        "is_new": true
+    },
+    {
+        "id": "vpn340627866.opengw.net:995",
+        "name": "South Korea 4064",
+        "country": "South Korea",
+        "host": "vpn340627866.opengw.net",
+        "port": 995,
+        "username": "vpn",
+        "password": "vpn",
+        "is_new": true
+    },
+    {
+        "id": "vpn367793598.opengw.net:1996",
+        "name": "United Kingdom 27",
+        "country": "United Kingdom",
+        "host": "vpn367793598.opengw.net",
+        "port": 1996,
+        "username": "vpn",
+        "password": "vpn",
+        "is_new": true
+    }
+]

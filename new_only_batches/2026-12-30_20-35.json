@@ -1,0 +1,22 @@
+[
+    {
+        "id": "vpn734459936.opengw.net:1533",
+        "name": "Japan 3453",
+        "country": "Japan",
+        "host": "vpn734459936.opengw.net",
+        "port": 1533,
+        "username": "vpn",
+        "password": "vpn",
+        "is_new": true
+    },
+    {
+        "id": "vpn396730599.opengw.net:1320",
+        "name": "South Korea 4082",
+        "country": "South Korea",
+        "host": "vpn396730599.opengw.net",
+        "port": 1320,
+        "username": "vpn",
+        "password": "vpn",
+        "is_new": true
+    }
+]

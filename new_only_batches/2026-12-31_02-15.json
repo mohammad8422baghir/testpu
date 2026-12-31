@@ -1,0 +1,42 @@
+[
+    {
+        "id": "vpn818512537.opengw.net:995",
+        "name": "South Korea 4083",
+        "country": "South Korea",
+        "host": "vpn818512537.opengw.net",
+        "port": 995,
+        "username": "vpn",
+        "password": "vpn",
+        "is_new": true
+    },
+    {
+        "id": "vpn191404381.opengw.net:1339",
+        "name": "Iran 7",
+        "country": "Iran",
+        "host": "vpn191404381.opengw.net",
+        "port": 1339,
+        "username": "vpn",
+        "password": "vpn",
+        "is_new": true
+    },
+    {
+        "id": "vpn858248926.opengw.net:1394",
+        "name": "South Korea 4084",
+        "country": "South Korea",
+        "host": "vpn858248926.opengw.net",
+        "port": 1394,
+        "username": "vpn",
+        "password": "vpn",
+        "is_new": true
+    },
+    {
+        "id": "vpn846674073.opengw.net:995",
+        "name": "Macao 1",
+        "country": "Macao",
+        "host": "vpn846674073.opengw.net",
+        "port": 995,
+        "username": "vpn",
+        "password": "vpn",
+        "is_new": true
+    }
+]

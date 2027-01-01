@@ -1,90 +1,30 @@
 [
     {
-        "id": "vpn789591295.opengw.net:1496",
-        "name": "Thailand 207",
-        "country": "Thailand",
-        "host": "vpn789591295.opengw.net",
-        "port": 1496,
-        "username": "vpn",
-        "password": "vpn",
-        "is_new": true
-    },
-    {
-        "id": "vpn404822417.opengw.net:1627",
-        "name": "Japan 3467",
-        "country": "Japan",
-        "host": "vpn404822417.opengw.net",
-        "port": 1627,
-        "username": "vpn",
-        "password": "vpn",
-        "is_new": true
-    },
-    {
-        "id": "vpn592438288.opengw.net:995",
-        "name": "South Korea 4097",
+        "id": "vpn326161661.opengw.net:1839",
+        "name": "South Korea 4102",
         "country": "South Korea",
-        "host": "vpn592438288.opengw.net",
+        "host": "vpn326161661.opengw.net",
+        "port": 1839,
+        "username": "vpn",
+        "password": "vpn",
+        "is_new": true
+    },
+    {
+        "id": "vpn257872841.opengw.net:995",
+        "name": "South Korea 4103",
+        "country": "South Korea",
+        "host": "vpn257872841.opengw.net",
         "port": 995,
         "username": "vpn",
         "password": "vpn",
         "is_new": true
     },
     {
-        "id": "vpn241624719.opengw.net:1536",
-        "name": "Japan 3468",
+        "id": "vpn313685464.opengw.net:1988",
+        "name": "Japan 3470",
         "country": "Japan",
-        "host": "vpn241624719.opengw.net",
-        "port": 1536,
-        "username": "vpn",
-        "password": "vpn",
-        "is_new": true
-    },
-    {
-        "id": "vpn437437232.opengw.net:1541",
-        "name": "South Korea 4098",
-        "country": "South Korea",
-        "host": "vpn437437232.opengw.net",
-        "port": 1541,
-        "username": "vpn",
-        "password": "vpn",
-        "is_new": true
-    },
-    {
-        "id": "vpn875631489.opengw.net:1352",
-        "name": "South Korea 4099",
-        "country": "South Korea",
-        "host": "vpn875631489.opengw.net",
-        "port": 1352,
-        "username": "vpn",
-        "password": "vpn",
-        "is_new": true
-    },
-    {
-        "id": "vpn960849300.opengw.net:995",
-        "name": "South Korea 4100",
-        "country": "South Korea",
-        "host": "vpn960849300.opengw.net",
-        "port": 995,
-        "username": "vpn",
-        "password": "vpn",
-        "is_new": true
-    },
-    {
-        "id": "vpn707698351.opengw.net:1584",
-        "name": "South Korea 4101",
-        "country": "South Korea",
-        "host": "vpn707698351.opengw.net",
-        "port": 1584,
-        "username": "vpn",
-        "password": "vpn",
-        "is_new": true
-    },
-    {
-        "id": "vpn275986553.opengw.net:1866",
-        "name": "Japan 3469",
-        "country": "Japan",
-        "host": "vpn275986553.opengw.net",
-        "port": 1866,
+        "host": "vpn313685464.opengw.net",
+        "port": 1988,
         "username": "vpn",
         "password": "vpn",
         "is_new": true

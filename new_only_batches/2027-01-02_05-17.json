@@ -1,0 +1,32 @@
+[
+    {
+        "id": "vpn990423882.opengw.net:995",
+        "name": "South Korea 4104",
+        "country": "South Korea",
+        "host": "vpn990423882.opengw.net",
+        "port": 995,
+        "username": "vpn",
+        "password": "vpn",
+        "is_new": true
+    },
+    {
+        "id": "vpn562742476.opengw.net:1528",
+        "name": "United States 556",
+        "country": "United States",
+        "host": "vpn562742476.opengw.net",
+        "port": 1528,
+        "username": "vpn",
+        "password": "vpn",
+        "is_new": true
+    },
+    {
+        "id": "vpn207435633.opengw.net:1730",
+        "name": "Japan 3471",
+        "country": "Japan",
+        "host": "vpn207435633.opengw.net",
+        "port": 1730,
+        "username": "vpn",
+        "password": "vpn",
+        "is_new": true
+    }
+]
